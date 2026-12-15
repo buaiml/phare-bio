@@ -29,6 +29,12 @@ SPEC = DatasetSpec(
     order=12,
     fetched=(FILE,),
     fetch=csv_from(URL, FILE),
+    # The hERG track's own scored dataset, so `se run` can be pointed at it: `CHALLENGE_DATASET=herg_train`.
+    # Two datasets now declare scored=True, so the variable must always be set; .env pins it to `train`,
+    # which keeps a bare `se run` on the regression track.
+    scored=True,
+    targets=("hERG_Inhibition",),
+    blind="test",
     sources={
         "herg": Source(
             kind="inhouse",
