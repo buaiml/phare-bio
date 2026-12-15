@@ -13,6 +13,7 @@ as a worked example of how to get started:
 - **CYP inhibition**: [`example/cyp`](https://github.com/dschlesinger/selenocysteine/tree/example/cyp)
 - **PXR induction**: [`example/pxr`](https://github.com/dschlesinger/selenocysteine/tree/example/pxr)
 - **ExpansionRx**: [`example/expansionrx`](https://github.com/dschlesinger/selenocysteine/tree/example/expansionrx)
+- **Phare Bio ADMET**: [`example/phare`](https://github.com/dschlesinger/selenocysteine/tree/example/phare)
 
 ## Setup
 
@@ -25,7 +26,7 @@ python3 -m venv .venv
 
 `dataset_defs/` ships **empty**: the framework carries no challenge. A dataset is one file carrying its own
 download and parse step, dropped into `src/selenocysteine/data_tools/dataset_defs/` or any package named in
-`$DATASET_DEFS`. The `example/cyp`, `example/pxr` and `example/expansionrx` branches each add one
+`$DATASET_DEFS`. The `example/cyp`, `example/pxr`, `example/expansionrx` and `example/phare` branches each add one
 challenge's definitions and are the worked examples to copy. See [docs/ADDING_DATA.md](docs/ADDING_DATA.md).
 
 ```bash
